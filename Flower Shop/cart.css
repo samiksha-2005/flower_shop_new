@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+h2{
+    text-align: center;
+    /* margin-top: 70px; */
+}
+
+.fa-solid.fa-trash{
+    color: #e74c3c;
+    transition: color 0.3s;
+}
+
+.fa-solid.fa-trash:hover{
+    color: #c0392b;
+}
+
+.cart-items{
+    margin-top: 70px;
+    /* margin-bottom: 50px; */
+    font-family: "Marcellus", serif;
+}
+
+.cart-items table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    margin-top: 50px;
+}
+
+.cart-items table img{
+    width: 150px;
+    height: 150px;
+}
+
+.cart-items table td:nth-child(1){
+    width: 100px;
+    text-align: center;
+}
+
+.cart-items table td:nth-child(2){
+    width: 150px;
+    text-align: center;
+}
+
+.cart-items table td:nth-child(3){
+    width: 250px;
+    text-align: center;
+}
+
+.cart-items table td:nth-child(4),
+.cart-items table td:nth-child(5), 
+.cart-items table td:nth-child(6){
+    width: 150px;
+    text-align: center;
+}
+
+.cart-items table td:nth-child(5) input{
+    width: 60px;
+    padding: 10px 5px 10px 15px;
+    outline: none;
+}
+
+.cart-items table thead{
+    border: 1px solid #e2e9e1;
+    border-left: none;
+    border-right: none;
+}
+
+.cart-items table thead td{
+    /* font-weight: 600; */
+    /* color: #666; */
+    text-transform: uppercase;
+    font-size: 16px;
+    padding: 18px 0;
+}
+
+.cart-items table tbody tr td{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}    
+
+.cart-items table tbody td{
+    font-size: 14px;
+    border-bottom: 1px solid #aea9a9e4;
+}
+

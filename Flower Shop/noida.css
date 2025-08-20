@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.description{
+    /* font-family: "Dancing Script", cursive; */
+    font-family: "Playwrite AU QLD", cursive;
+    line-height: 1.7;
+    margin: 20px auto;
+    font-weight: 300;
+    max-width: 1000px;
+    padding: 30px 40px;
+    background: linear-gradient(135deg, #ffffff 0%, #faf9f7 100%);
+    border: 2px solid transparent;
+    border-radius: 20px;
+    box-shadow: 
+        0 10px 30px rgba(154, 63, 107, 0.1),
+        0 1px 8px rgba(0, 0, 0, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    color: #4a4a4a;
+    text-align: justify;
+    position: relative;
+    background-clip: padding-box;
+    /* font-size: 20px; */
+}
+
+.description::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, #9a3f6b 0%, #d4a373 50%, #f5d5ae 100%);
+    border-radius: 22px;
+    z-index: -1;
+}
+
+.description::after {
+    content: '🌸';
+    position: absolute;
+    top: 100px;
+    right: 388px;
+    font-size: 24px;
+    opacity: 0.6;
+}
+
+/* body{
+    font-family: "Marcellus", serif;
+} */
+
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.noida{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    align-items: center;
+    /* margin-bottom: 50px; */
+    font-family: "Marcellus", serif;
+    width: 100%;
+    text-align: center;
+    margin-top: 70px;
+    border-bottom: 1px solid #aea9a9e4;
+    margin-bottom: 80px;
+}
+
+.noidaImg{
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.noidaImg:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.noida-1{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.noidaItem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.noidaItem p{
+    font-size: 15px;
+    text-align: center;
+    margin: 0;
+}
+
+.noida-1:last-child {
+    margin-bottom: 100px;
+}

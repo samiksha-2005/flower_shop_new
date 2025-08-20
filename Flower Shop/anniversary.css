@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Marcellus", serif;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 70px; */
+}
+
+.anniversary{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    align-items: center;
+    margin-top: 70px;
+    /* margin-bottom: 50px; */
+    font-family: "Marcellus", serif;
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid #aea9a9e4;
+    margin-bottom: 80px;
+}
+
+.anniversaryImg{
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.anniversaryImg:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.anniversary-1{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.anniversaryItem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.anniversaryItem p{
+    font-size: 15px;
+    text-align: center;
+    margin: 0;
+    /* margin-bottom: 100px; */
+}
+
+.anniversary-1:last-child {
+    margin-bottom: 100px;
+}

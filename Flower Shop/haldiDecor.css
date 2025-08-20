@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Marcellus", serif;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bannerImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.content{
+    background-color: #fff;
+    height: 35rem;
+    width: 35rem;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+    padding: 0 30px;
+}
+
+h1{
+    color: #9a3f6b;
+    margin-top: 38px;
+    font-size: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.content p{
+    line-height: 1.8;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    max-width: 95%;
+    color: #4a4a4a;
+    margin: 0 auto 40px auto;
+}
+
+.images{
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+    object-fit: cover;
+    overflow-x: auto;
+    margin-left: 15px;
+    margin-right: 15px;
+    border-bottom: 1px solid #aea9a9e4;
+}
+
+.images::-webkit-scrollbar{
+  display: none;
+}
+
+.haldiDecorImg{
+    height: 400px;
+    width: 350px;
+    border-radius: 10%;
+    margin-bottom: 100px;
+}
